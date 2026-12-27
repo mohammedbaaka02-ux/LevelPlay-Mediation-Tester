@@ -15,7 +15,7 @@ export function SdkMatrixTab() {
             </p>
           </div>
           <span className="font-mono text-[11px] text-[#0f766e] bg-[#0f766e]/10 px-2 py-1 rounded">
-            minSdk 24 · compileSdk 35 · Java 17
+            minSdk 24 · compileSdk 36 · targetSdk 35 · Java 17
           </span>
         </div>
 

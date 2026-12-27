@@ -136,7 +136,7 @@ export function ChecklistTab() {
               </div>
               <pre className="bg-[#0f172a] text-[#e2e8f0] rounded-md p-3 text-[11px] font-mono overflow-x-auto leading-relaxed">
 {`# Generate wrapper jar once (if not present)
-gradle wrapper --gradle-version 8.9
+gradle wrapper --gradle-version 8.11.1
 
 # Build Debug APK (Test Suite enabled)
 ./gradlew assembleDebug

@@ -55,7 +55,7 @@ In Android Studio:
 2. Run **Build -> Build Bundle(s) / APK(s) -> Build APK(s)** (debug), or **Build -> Generate Signed App Bundle / APK** (release).
 
 From the command line (in a machine with Android Studio / JDK 17 / Android SDK installed):
-- First generate the wrapper jar if needed: `gradle wrapper --gradle-version 8.9`
+- First generate the wrapper jar if needed: `gradle wrapper --gradle-version 8.11.1`
 - Debug APK: `./gradlew assembleDebug` -> `app/build/outputs/apk/debug/app-debug.apk`
 - Release APK: `./gradlew assembleRelease` -> `app/build/outputs/apk/release/app-release-unsigned.apk`
 - Install via ADB: `adb install -r app/build/outputs/apk/debug/app-debug.apk`
