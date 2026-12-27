@@ -1,0 +1,6 @@
+{
+  "name": "LevelPlay Mediation Tester",
+  "description": "Complete native Android (Kotlin, Gradle Kotlin DSL) Unity LevelPlay ad mediation testing project with SDK matrix, bidding checklist, config validator, and ZIP exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

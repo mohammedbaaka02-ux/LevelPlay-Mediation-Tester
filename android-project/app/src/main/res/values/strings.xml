@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">LevelPlay Tester</string>
+    <string name="btn_load_banner">Load / Show Banner</string>
+    <string name="btn_hide_banner">Hide Banner</string>
+    <string name="btn_load_interstitial">Load Interstitial</string>
+    <string name="btn_show_interstitial">Show Interstitial</string>
+    <string name="btn_load_rewarded">Load Rewarded</string>
+    <string name="btn_show_rewarded">Show Rewarded</string>
+    <string name="btn_reload_config">Reload Config</string>
+    <string name="btn_open_test_suite">Open Test Suite</string>
+    <string name="btn_clear_log">Clear</string>
+    <string name="btn_copy_log">Copy</string>
+    <string name="label_callback_log">Callback &amp; Revenue Log</string>
+    <string name="status_initializing">Config: downloading from Google Drive... | SDK: waiting</string>
+</resources>

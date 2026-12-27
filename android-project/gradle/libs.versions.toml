@@ -1,0 +1,40 @@
+[versions]
+agp = "8.7.3"
+kotlin = "2.1.0"
+coreKtx = "1.15.0"
+appcompat = "1.7.0"
+material = "1.12.0"
+activity = "1.9.3"
+constraintlayout = "2.2.0"
+playServicesAdsIdentifier = "18.0.1"
+
+# Unity LevelPlay 9.x SDK & Adapters (verified compatible on Maven Central)
+# Note: All four adapters below bundle their underlying network SDKs transitively:
+# - unityads-adapter 5.15.0+ includes Unity Ads SDK
+# - admob-adapter 5.18.0+ includes Google Mobile Ads SDK
+# - facebook-adapter 5.6.0+ includes Meta Audience Network SDK
+# - yandex-adapter 5.17.0+ includes Yandex Mobile Ads SDK (requires mediation-sdk >= 9.6.1)
+levelplaySdk = "9.8.0"
+levelplayUnityAdsAdapter = "5.16.0"
+levelplayAdMobAdapter = "5.21.0"
+levelplayFacebookAdapter = "5.8.0"
+levelplayYandexAdapter = "5.18.0"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+play-services-ads-identifier = { group = "com.google.android.gms", name = "play-services-ads-identifier", version.ref = "playServicesAdsIdentifier" }
+
+# Unity LevelPlay Core + Network Adapters
+levelplay-mediation-sdk = { group = "com.unity3d.ads-mediation", name = "mediation-sdk", version.ref = "levelplaySdk" }
+levelplay-unityads-adapter = { group = "com.unity3d.ads-mediation", name = "unityads-adapter", version.ref = "levelplayUnityAdsAdapter" }
+levelplay-admob-adapter = { group = "com.unity3d.ads-mediation", name = "admob-adapter", version.ref = "levelplayAdMobAdapter" }
+levelplay-facebook-adapter = { group = "com.unity3d.ads-mediation", name = "facebook-adapter", version.ref = "levelplayFacebookAdapter" }
+levelplay-yandex-adapter = { group = "com.unity3d.ads-mediation", name = "yandex-adapter", version.ref = "levelplayYandexAdapter" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
